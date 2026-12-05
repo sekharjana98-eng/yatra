@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YATRA — Your Journey, Our Priority</title>
+<style>
+:root{--navy:#092d4d;--blue:#155b86;--gold:#f2a93b;--pale:#eaf2f8;--ink:#183247;--muted:#667b8b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#f7fafc}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 18px #092d4d12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-size:27px;font-weight:900;letter-spacing:2px;color:var(--navy)}
+.brand-mark{width:40px;height:40px;border-radius:13px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:22px}
+nav{display:flex;gap:26px;font-size:14px;font-weight:650;color:#41586a}nav a:hover{color:var(--blue)}
+.nav-cta,.btn{background:var(--gold);color:var(--navy);padding:12px 19px;border-radius:10px;font-weight:800;border:0;cursor:pointer}
+.hero{background:linear-gradient(100deg,rgba(5,35,60,.92),rgba(5,35,60,.48)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:92px 0 125px}
+.eyebrow{color:#ffd58c;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
+.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.05;max-width:650px;margin:17px 0}
+.hero p{font-size:18px;line-height:1.7;color:#e0edf5;max-width:580px}
+.search-panel{background:#fff;color:var(--ink);border-radius:20px;padding:22px;box-shadow:0 18px 50px #001d332c;margin-top:-68px;position:relative}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tab{border:1px solid #dce7ef;background:#f5f8fa;color:#476174;border-radius:10px;padding:11px 16px;font-weight:750;cursor:pointer}
+.tab.active{background:var(--navy);border-color:var(--navy);color:white}
+.fields{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.field label{display:block;font-size:12px;color:var(--muted);font-weight:750;margin:0 0 7px 3px}
+.field input,.field select{width:100%;height:48px;border:1px solid #dce6ed;border-radius:9px;padding:0 12px;font-size:14px;color:var(--ink);background:#fff}
+.search-action{display:flex;justify-content:flex-end;margin-top:16px}
+.notice{font-size:12px;color:var(--muted);margin:13px 2px 0;line-height:1.5}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head .eyebrow{color:#b87512}.section-head h2{font-size:34px;color:var(--navy);margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:white;border:1px solid #e6edf2;border-radius:16px;overflow:hidden;box-shadow:0 8px 26px #092d4d0a;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #092d4d14}
+.card img{width:100%;height:150px;object-fit:cover;display:block}.card-body{padding:18px}.icon{font-size:23px}.card h3{color:var(--navy);margin:10px 0 7px}.card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+.why{background:var(--pale)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;padding:24px;border-radius:15px}.feature b{display:block;color:var(--navy);margin:12px 0 7px}.feature p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-grid img{width:100%;height:340px;object-fit:cover;border-radius:20px}.about-grid h2{font-size:34px;color:var(--navy);margin:8px 0 15px}.about-grid p{color:var(--muted);line-height:1.8}
+.contact{background:var(--navy);color:#fff;padding:54px 0}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.contact h2{font-size:30px;margin:0 0 8px}.contact p{color:#d4e1ea;margin:0}
+footer{background:#06243d;color:#c5d4df;padding:25px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{gap:12px;font-size:12px}.fields{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.hero{padding:70px 0 110px}}
+@media(max-width:520px){.nav{height:auto;padding:14px 0;flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between}.nav-cta{padding:10px 13px}.fields{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{padding:60px 0 95px}.hero p{font-size:16px}.search-panel{padding:16px}.section-head h2{font-size:28px}.contact-inner{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brand-mark">✈</span>YATRA</a>
+<nav><a href="#home">Home</a><a href="#services">Travel services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#booking">Plan a trip</a>
+</div></header>
+<main id="home">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Explore more. Worry less.</div>
+<h1>Your journey,<br>our priority.</h1>
+<p>Discover a simpler way to plan your next trip. Explore flights, stays, trains and buses — all in one place.</p>
+<a class="btn" href="#booking">Start your journey&nbsp; →</a>
+</div></div>
+<div class="wrap" id="booking"><div class="search-panel">
+<div class="tabs" role="tablist">
+<button class="tab active" data-kind="Flights">✈ Flights</button><button class="tab" data-kind="Hotels">⌂ Hotels</button><button class="tab" data-kind="Trains">▤ Trains</button><button class="tab" data-kind="Buses">▰ Buses</button>
+</div>
+<form id="searchForm">
+<div class="fields" id="fields"></div>
+<div class="search-action"><button class="btn" type="submit">Search <span id="searchKind">Flights</span> →</button></div>
+</form>
+<p class="notice">Prototype notice: search forms are a design demo. Live availability, prices, reservations and payments are not connected yet.</p>
+</div></div>
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Travel your way</div><h2>Everything you need for the journey</h2><p>Choose the way you want to travel and start planning with confidence.</p></div>
+<div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80" alt="Airplane above clouds"><div class="card-body"><span class="icon">✈️</span><h3>Flights</h3><p>Explore routes and compare flight options for your next adventure.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Hotel swimming pool"><div class="card-body"><span class="icon">🏨</span><h3>Hotels</h3><p>Find a comfortable place to stay, from city breaks to getaways.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=80" alt="Train crossing scenic landscape"><div class="card-body"><span class="icon">🚆</span><h3>Trains</h3><p>Plan rail journeys and discover new places along the way.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=700&q=80" alt="Coach bus on a road"><div class="card-body"><span class="icon">🚌</span><h3>Buses</h3><p>Find convenient bus journeys for nearby and long-distance travel.</p></div></article>
+</div></div></section>
+<section class="why"><div class="wrap"><div class="section-head"><div class="eyebrow">Why YATRA</div><h2>Make every trip feel easy</h2><p>A clear, friendly starting point for your travel plans.</p></div>
+<div class="features"><div class="feature"><span class="icon">🧭</span><b>One simple starting point</b><p>Explore four travel categories from one clean homepage.</p></div><div class="feature"><span class="icon">📱</span><b>Made for every screen</b><p>A responsive layout designed for mobile, tablet and desktop.</p></div><div class="feature"><span class="icon">🤝</span><b>Helpful travel support</b><p>Add your own contact details and customer support information.</p></div></div>
+</div></section>
+<section id="about"><div class="wrap about-grid"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Beautiful travel landscape"><div><div class="eyebrow" style="color:#b87512">About YATRA</div><h2>Travel begins with a good plan.</h2><p>YATRA is a travel website concept created to bring flight, hotel, train and bus discovery together in one convenient place. Our goal is to make planning feel simple, clear and inspiring.</p><p><b>Note:</b> YATRA is currently a website prototype, not a live travel agency. Booking partners, customer support and payment services must be connected before accepting real bookings.</p></div></div></section>
+<div class="contact" id="contact"><div class="wrap contact-inner"><div><h2>Ready for your next journey?</h2><p>Have a question? Add your official email and phone number here.</p></div><a class="btn" href="mailto:hello@yatra.example">Contact YATRA</a></div></div>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> YATRA. All rights reserved.</span><span>Your Journey, Our Priority.</span></div></footer>
+<script>
+const configs={
+ Flights:[['From','text','Kolkata'],['To','text','New Delhi'],['Departure','date',''],['Travellers','number','1']],
+ Hotels:[['Destination','text','Goa'],['Check-in','date',''],['Check-out','date',''],['Guests','number','2']],
+ Trains:[['From station','text','Howrah'],['To station','text','New Delhi'],['Journey date','date',''],['Passengers','number','1']],
+ Buses:[['From','text','Kolkata'],['To','text','Siliguri'],['Travel date','date',''],['Passengers','number','1']]
+};
+let current='Flights';
+const fields=document.getElementById('fields');
+function render(){
+ fields.innerHTML=configs[current].map(([label,type,placeholder],i)=>`<div class="field"><label for="f${i}">${label}</label><input id="f${i}" type="${type}" ${type==='number'?'min="1" value="'+placeholder+'"':'placeholder="'+placeholder+'"'} ${type==='text'?'required':''}></div>`).join('');
+ document.getElementById('searchKind').textContent=current;
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.kind===current));
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{current=b.dataset.kind;render()}));
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();alert(`YATRA ${current} demo\\nYour search form is ready. Connect a travel booking provider or API to show live results and accept bookings.`)});
+document.getElementById('year').textContent=new Date().getFullYear();
+render();
+</script>
+</body></html>
